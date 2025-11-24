@@ -1,0 +1,23 @@
+[33mcommit 82a8cf5570c8e7227b7c2b8d7b32650b618637da[m[33m ([m[1;36mHEAD -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: shrey_akan <shereyansjain0904@gmail.com>
+Date:   Sat Sep 2 04:10:58 2023 -0700
+
+    updated docker
+
+[33mcommit 7f68725f3359aeb0563d5251f1761d1c80175394[m
+Author: shrey_akan <shereyansjain0904@gmail.com>
+Date:   Sat Sep 2 03:58:02 2023 -0700
+
+    removed -0skipTests
+
+[33mcommit ef2f2adbacfd5919b4e8e91af99fc297210a0c36[m
+Author: shrey_akan <shereyansjain0904@gmail.com>
+Date:   Sat Sep 2 03:25:54 2023 -0700
+
+    Dockerfile
+
+[33mcommit 572995e9b0e33367a69a480205f5c5c0c66839a6[m
+Author: shrey_akan <shereyansjain0904@gmail.com>
+Date:   Sat Sep 2 02:42:03 2023 -0700
+
+    back commit
